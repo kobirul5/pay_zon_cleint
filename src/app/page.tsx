@@ -7,5 +7,17 @@ import HowItWorksSection from "@/components/home/HowItWorksSection";
 import CTASection from "@/components/home/CTASection";
 
 export default function HomePage() {
-  return <div className="fintech-site"><Navbar /><main><HeroSection /><SecuritySection /><FeaturesSection /><HowItWorksSection /><CTASection /></main><Footer /></div>;
+  return (
+    <div className="fintech-site">
+      <Navbar />
+      <main>
+        <HeroSection />
+        <SecuritySection />
+        <FeaturesSection />
+        <HowItWorksSection />
+        <CTASection />
+      </main>
+      <Footer />
+    </div>
+  );
 }
