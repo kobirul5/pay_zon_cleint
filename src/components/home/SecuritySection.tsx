@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "motion/react";
-import { ArrowUpRight, Fingerprint, KeyRound, LockKeyhole, ShieldCheck } from "lucide-react";
+import Image from "next/image";
+import { ArrowUpRight, Fingerprint, KeyRound, LockKeyhole } from "lucide-react";
 import { reveal } from "./animation";
 import ButtonLink from "./ButtonLink";
 import Eyebrow from "./Eyebrow";
@@ -26,12 +27,16 @@ export default function SecuritySection() {
           <p className="text-sm leading-[1.75] text-[#667487] max-[620px]:max-w-[440px]">We protect every payment with thoughtful safeguards and trusted partners, so you can focus on what matters.</p>
           <div className="mt-3 inline-flex"><ButtonLink href="#features">Explore our security standards <ArrowUpRight size={18} /></ButtonLink></div>
         </div>
-        <div className="relative grid size-[330px] justify-self-center place-items-center max-[850px]:scale-[.83] max-[620px]:mt-0.5 max-[620px]:h-[245px] max-[620px]:scale-[.78] max-[620px]:self-center" aria-hidden="true">
+        <div className="relative flex h-[330px] w-full max-w-[330px] items-center justify-center justify-self-center max-[850px]:scale-[.83] max-[620px]:mt-0.5 max-[620px]:h-[245px] max-[620px]:scale-[.78] max-[620px]:self-center" aria-hidden="true">
           <div className="absolute size-[245px] rounded-full bg-[radial-gradient(circle,#dff1ff_0%,#f5fbff_68%,transparent_69%)]" />
-          <div className="relative grid h-[200px] w-[174px] rotate-1 place-items-center rounded-[50%_50%_47%_47%/18%_18%_72%_72%] border-[5px] border-[#0873da] bg-[linear-gradient(140deg,#f7fdff,#8ed5ff_70%,#4da7f7)] text-[#0781ed] [filter:drop-shadow(13px_16px_9px_#1266bb38)] before:absolute before:inset-3 before:rounded-[inherit] before:border-2 before:border-white/75">
-            <ShieldCheck className="size-[108px] [filter:drop-shadow(2px_4px_2px_#1d6bb764)]" strokeWidth={1.25} />
-          </div>
-          <div className="absolute top-[38px] right-[47px] text-[28px] text-[#48aefb]">✦</div>
+          <Image
+            src="/security/image%207.png"
+            alt="Blue shield with a checkmark representing secure payments"
+            width={431}
+            height={444}
+            sizes="(max-width: 620px) 300px, 330px"
+            className="relative z-[1] h-auto max-h-full w-full max-w-[330px] object-contain"
+          />
         </div>
       </motion.div>
 
