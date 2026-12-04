@@ -19,8 +19,8 @@ export default function NavbarActions({
   if (fintech) {
     return (
       <div className="flex items-center gap-3">
-        <Link href="/coming-soon" className="fintech-login">Login</Link>
-        <button type="button" onClick={onToggleMobileMenu} aria-expanded={isMobileMenuOpen} aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"} className="fintech-mobile-toggle md:hidden">
+        <Link href="/coming-soon" className="hidden min-w-[118px] h-12 place-items-center rounded-full bg-[#087ef5] text-sm font-semibold text-white md:inline-grid">Login</Link>
+        <button type="button" onClick={onToggleMobileMenu} aria-expanded={isMobileMenuOpen} aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"} className="hidden size-10 place-items-center rounded-full border border-[#d9e7f3] bg-white text-[#111c2d] max-md:grid">
           {isMobileMenuOpen ? <X className="size-4" /> : <Menu className="size-4" />}
         </button>
       </div>

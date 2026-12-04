@@ -46,17 +46,17 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
 
   return (
     <header
-      className={`${isDarkSurface ? "" : "fintech-navbar"} fixed inset-x-0 top-0 z-50 transition-all duration-300 ${headerTone}`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${headerTone}`}
     >
-      <div className={`${isDarkSurface ? "" : "nav-inner"} mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8 lg:px-10`}>
+      <div className={`${isDarkSurface ? "mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8 lg:px-10" : "mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between"}`}>
         <Link
           href="/#hero"
-          className={`fintech-brand font-serif text-xl font-semibold transition-opacity hover:opacity-80 sm:text-2xl ${textTone}`}
+          className={`inline-flex items-center gap-2.5 font-sans text-[23px] font-bold tracking-[-0.8px] transition-opacity hover:opacity-80 ${textTone}`}
         >
-          {isDarkSurface ? "Payzon" : <><span className="brand-mark" aria-hidden="true">P</span><span>Payzon</span></>}
+          {isDarkSurface ? "Payzon" : <><span className="grid size-[29px] skew-y-[-5deg] place-items-center rounded-[9px_4px_9px_4px] bg-[#087ef5] text-[21px] leading-none font-extrabold italic text-white" aria-hidden="true">P</span><span>Payzon</span></>}
         </Link>
 
-        <nav aria-label="Primary" className={`${isDarkSurface ? "" : "fintech-nav-links desktop-links"} hidden items-center gap-6 md:flex lg:gap-7`}>
+        <nav aria-label="Primary" className={`${isDarkSurface ? "" : "mx-auto gap-[clamp(25px,3vw,48px)]"} hidden items-center md:flex`}>
           {NAV_LINKS.map((item) => <Link key={item.label} href={item.href} className={`text-xs font-medium tracking-wide transition-colors ${linkHoverTone}`}>{item.label}</Link>)}
         </nav>
 
@@ -77,7 +77,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.22, ease: "easeOut" }}
-            className={`${isDarkSurface ? "" : "mobile-links"} mx-4 mb-4 overflow-hidden rounded-2xl border p-4 shadow-xl backdrop-blur-xl md:hidden ${
+            className={`absolute top-[68px] right-5 left-5 z-50 mx-0 mb-4 overflow-hidden rounded-2xl border p-4 shadow-xl backdrop-blur-xl md:hidden ${
               isDarkSurface
                 ? "border-white/15 bg-[#19191d]/95 text-[#fdf2ea]"
                 : "border-[#087ef5]/15 bg-white/98 text-[#23364b]"
