@@ -1,20 +1,14 @@
-import { ArrowUpRight, CreditCard, Wallet } from "lucide-react";
 import { motion } from "motion/react";
 import { reveal } from "./animation";
 
 export type StepData = { number: string; title: string; description: string };
-const icons = [Wallet, CreditCard, ArrowUpRight];
 
 export default function StepCard({ step, index }: { step: StepData; index: number }) {
-  const Icon = icons[index];
   return (
-    <motion.article {...reveal} transition={{ ...reveal.transition, delay: index * .1 }} className="relative min-h-[228px] overflow-hidden rounded-[19px] border border-[#edf0f4] bg-[#f9fafb] px-[25px] py-6 max-[620px]:min-h-[180px] max-[620px]:p-5">
-      <span className="text-[9px] font-bold tracking-[1.1px] text-[#738299]">STEP {step.number}</span>
-      <div className="mt-[19px] grid size-10 place-items-center rounded-xl bg-[#e8f3ff] text-[#087ef5] max-[620px]:mt-[13px]"><Icon className="size-[19px]" /></div>
-      <h3 className="relative z-[1] mt-4 mb-[7px] text-[15px] font-semibold max-[620px]:mt-3">{step.title}</h3>
-      <p className="relative z-[1] m-0 max-w-[245px] text-[11px] leading-[1.6] text-[#667487]">{step.description}</p>
-      <span className="absolute right-5 -bottom-[22px] text-[112px] leading-none font-bold tracking-[-8px] text-transparent opacity-[.92] [-webkit-text-stroke:1px_#1686ff] max-[620px]:right-[15px] max-[620px]:-bottom-7 max-[620px]:text-[100px]">{step.number}</span>
-      <span className="absolute top-[23px] right-[21px] z-[2] text-[#a8b5c2]"><ArrowUpRight size={19} /></span>
+    <motion.article {...reveal} transition={{ ...reveal.transition, delay: index * .1 }} className="relative min-h-[332px] overflow-hidden rounded-[18px] bg-[#f8f8f8] px-8 py-8 max-[620px]:min-h-[250px] max-[620px]:rounded-2xl max-[620px]:px-6 max-[620px]:py-6">
+      <h3 className="relative z-[1] m-0 text-[23px] leading-[1.3] font-semibold tracking-[-.3px] max-[620px]:text-[20px]">{step.title}</h3>
+      <p className="relative z-[1] mt-4 mb-0 max-w-[310px] text-base leading-[1.3] text-[#667487] max-[620px]:max-w-[270px] max-[620px]:text-sm">{step.description}</p>
+      <span className="absolute bottom-[38px] left-8 text-[104px] leading-[.9] font-semibold tracking-[-5px] text-transparent opacity-100 [-webkit-text-stroke:1.5px_#087ef5] max-[620px]:bottom-[25px] max-[620px]:left-6 max-[620px]:text-[82px]">{step.number}</span>
     </motion.article>
   );
 }
