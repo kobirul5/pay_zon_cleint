@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import NavbarActions from "./NavbarActions";
@@ -39,7 +40,6 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
         ? "bg-white/90 border-b border-[#087ef5]/10 backdrop-blur-xl shadow-[0_8px_30px_rgba(8,126,245,0.06)]"
       : "bg-transparent";
 
-  const textTone = isDarkSurface ? "text-[#fdf2ea]" : "text-[#087ef5]";
   const linkHoverTone = isDarkSurface
     ? "text-[#fdf2ea]/80 hover:text-white"
     : "text-[#586575] hover:text-[#087ef5]";
@@ -51,9 +51,17 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
       <div className={`${isDarkSurface ? "mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8 lg:px-10" : "mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between max-[620px]:h-16 max-[620px]:w-[calc(100%-40px)]"}`}>
         <Link
           href="/#hero"
-          className={`inline-flex items-center gap-2.5 text-[23px] font-bold tracking-[-0.8px] transition-opacity hover:opacity-80 max-[620px]:text-[19px] ${textTone}`}
+          className="inline-flex items-center transition-opacity hover:opacity-80"
+          aria-label="Payzon home"
         >
-          {isDarkSurface ? "Payzon" : <><span className="grid size-[29px] skew-y-[-5deg] place-items-center rounded-[9px_4px_9px_4px] bg-[#087ef5] text-[21px] leading-none font-extrabold italic text-white max-[620px]:size-[25px] max-[620px]:text-[18px]" aria-hidden="true">P</span><span>Payzon</span></>}
+          <Image
+            src="/logo/logo_with_text.png"
+            alt="Payzon"
+            width={267}
+            height={65}
+            className={`h-auto w-[136px] max-[620px]:w-[124px] ${isDarkSurface ? "brightness-0 invert" : ""}`}
+            priority
+          />
         </Link>
 
         <nav aria-label="Primary" className={`${isDarkSurface ? "" : "mx-auto gap-[clamp(25px,3vw,48px)]"} hidden items-center md:flex`}>

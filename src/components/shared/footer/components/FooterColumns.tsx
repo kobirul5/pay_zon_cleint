@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const FOOTER_COLUMNS = [
   {
@@ -31,8 +32,8 @@ export default function FooterColumns() {
   return (
     <div className="grid grid-cols-[1.8fr_1fr_1fr_1fr] gap-10 py-[58px] pb-[45px] max-[850px]:gap-6 max-[620px]:grid-cols-2 max-[620px]:gap-x-5 max-[620px]:gap-y-8 max-[620px]:py-[42px] max-[620px]:pb-8">
       <div className="max-[620px]:col-span-full">
-        <Link href="/#hero" className="inline-flex items-center gap-2.5 text-[31px] font-bold tracking-[-0.8px] text-[#087ef5]" aria-label="Payzon home">
-          <span className="grid size-9 skew-y-[-5deg] place-items-center rounded-[9px_4px_9px_4px] bg-[#087ef5] text-[26px] leading-none font-extrabold italic text-white" aria-hidden="true">P</span><span>Payzon</span>
+        <Link href="/#hero" className="inline-flex items-center transition-opacity hover:opacity-80" aria-label="Payzon home">
+          <Image src="/logo/logo_with_text.png" alt="Payzon" width={267} height={65} className="h-auto w-[160px]" />
         </Link>
         <p className="my-4 text-[11px] leading-[1.65] text-[#788594] max-[620px]:my-3">Your money, in good hands.<br />A secure digital wallet for everyday life.</p>
         <div className="flex gap-[9px]">
