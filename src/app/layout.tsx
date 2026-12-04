@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "DERMÉA — Money, made more human",
+  title: "Payzon — Money, made more human",
   description:
-    "A secure digital wallet for everyday payments. Send money, pay bills and manage it all in one place with DERMÉA.",
+    "A secure digital wallet for everyday payments. Send money, pay bills and manage it all in one place with Payzon.",
 };
 
 export default function RootLayout({

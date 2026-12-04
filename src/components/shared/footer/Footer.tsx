@@ -7,7 +7,7 @@ export default function Footer() {
         <FooterColumns />
 
         <div className="footer-bottom">
-          <p>© 2026 DERMÉA. All rights reserved.</p>
+          <p>© 2026 Payzon. All rights reserved.</p>
           <p>Made for everyday life <span className="footer-heart">♥</span></p>
         </div>
       </div>

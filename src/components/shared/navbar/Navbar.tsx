@@ -53,7 +53,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
           href="/#hero"
           className={`fintech-brand font-serif text-xl font-semibold transition-opacity hover:opacity-80 sm:text-2xl ${textTone}`}
         >
-          {isDarkSurface ? "DERMÉA" : <><span className="brand-mark" aria-hidden="true">D</span><span>DERMÉA</span></>}
+          {isDarkSurface ? "Payzon" : <><span className="brand-mark" aria-hidden="true">P</span><span>Payzon</span></>}
         </Link>
 
         <nav aria-label="Primary" className={`${isDarkSurface ? "" : "fintech-nav-links desktop-links"} hidden items-center gap-6 md:flex lg:gap-7`}>

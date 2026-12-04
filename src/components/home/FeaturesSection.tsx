@@ -12,5 +12,5 @@ const features: FeatureItemData[] = [
 ];
 
 export default function FeaturesSection() {
-  return <section className="features" id="features"><div className="section-wrap"><motion.div className="features-heading" {...reveal}><div><Eyebrow>THE EVERYDAY, SIMPLIFIED</Eyebrow><h2>Everything you need<br />to manage <em>payments.</em></h2></div><p>From the first tap to the final receipt, Derméa keeps your money moving simply and clearly.</p></motion.div><div className="feature-list">{features.map((feature) => <FeatureItem key={feature.number} {...feature} />)}</div></div></section>;
+  return <section className="features" id="features"><div className="section-wrap"><motion.div className="features-heading" {...reveal}><div><Eyebrow>THE EVERYDAY, SIMPLIFIED</Eyebrow><h2>Everything you need<br />to manage <em>payments.</em></h2></div><p>From the first tap to the final receipt, Payzon keeps your money moving simply and clearly.</p></motion.div><div className="feature-list">{features.map((feature) => <FeatureItem key={feature.number} {...feature} />)}</div></div></section>;
 }

@@ -22,7 +22,7 @@ const FOOTER_COLUMNS = [
     links: [
       { label: "Help center", href: "/coming-soon" },
       { label: "FAQs", href: "/coming-soon" },
-      { label: "Contact us", href: "mailto:hello@dermea.example" },
+      { label: "Contact us", href: "mailto:hello@payzon.example" },
     ],
   },
 ];
@@ -31,8 +31,8 @@ export default function FooterColumns() {
   return (
     <div className="footer-main">
       <div className="footer-brand-col">
-        <Link href="/#hero" className="brand brand-footer" aria-label="DERMÉA home">
-          <span className="brand-mark" aria-hidden="true">D</span><span>DERMÉA</span>
+        <Link href="/#hero" className="brand brand-footer" aria-label="Payzon home">
+          <span className="brand-mark" aria-hidden="true">P</span><span>Payzon</span>
         </Link>
         <p>Your money, in good hands.<br />A secure digital wallet for everyday life.</p>
         <div className="socials">

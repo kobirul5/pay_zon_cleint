@@ -6,7 +6,7 @@ import ButtonLink from "./ButtonLink";
 import Eyebrow from "./Eyebrow";
 
 function PaymentCards() {
-  return <div className="cards-stage" aria-label="Three colorful Derméa payment cards"><div className="grid-glow" />{["amber", "violet", "slate"].map((tone) => <div key={tone} className={`bank-card card-${tone}`}><span>Alex Morgan</span><CreditCard /><b>••••</b><strong>DERMÉA</strong></div>)}<a className="scroll-badge" href="#security" aria-label="Explore security"><span>Explore more · Explore more ·</span><i><ArrowDown size={26} /></i></a></div>;
+  return <div className="cards-stage" aria-label="Three colorful Payzon payment cards"><div className="grid-glow" />{["amber", "violet", "slate"].map((tone) => <div key={tone} className={`bank-card card-${tone}`}><span>Alex Morgan</span><CreditCard /><b>••••</b><strong>PAYZON</strong></div>)}<a className="scroll-badge" href="#security" aria-label="Explore security"><span>Explore more · Explore more ·</span><i><ArrowDown size={26} /></i></a></div>;
 }
 
 export default function HeroSection() {

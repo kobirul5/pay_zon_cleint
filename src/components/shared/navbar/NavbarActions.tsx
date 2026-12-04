@@ -38,7 +38,7 @@ export default function NavbarActions({
     <div className="flex items-center gap-3 sm:gap-5">
       <Link
         href="/coming-soon"
-        aria-label="Explore DERMÉA"
+        aria-label="Explore Payzon"
         className={`hidden items-center gap-1.5 text-xs font-medium tracking-wide transition-colors sm:inline-flex ${linkTone}`}
       >
         <Search className="size-3.5" />

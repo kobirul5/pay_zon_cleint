@@ -7,7 +7,7 @@ export default function ComingSoonMessage() {
         </h1>
       </div>
       <p className="mt-6 max-w-md text-xs leading-relaxed text-neutral-400 sm:mt-8 sm:max-w-lg sm:text-sm md:text-[13px] md:leading-6">
-        DERMÉA is getting ready to make payments simpler. Check back soon for
+        Payzon is getting ready to make payments simpler. Check back soon for
         updates.
       </p>
     </>
