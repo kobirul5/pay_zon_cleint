@@ -87,3 +87,71 @@ button { font: inherit; }
   .mobile-links a { padding: 13px 17px; color: #45556a; font-size: 13px; }
   .mobile-links a+a { border-top: 1px solid #edf1f5; }
 }
+
+/* Hero composition tuned to the supplied Payzon reference. */
+.fintech-navbar .desktop-links { margin: 0 auto; gap: clamp(25px, 3vw, 48px); }
+.fintech-navbar .nav-inner { width: min(1240px, calc(100% - 64px)); height: 92px; }
+.fintech-navbar .fintech-login { min-width: 118px; height: 48px; }
+.hero { height: clamp(1050px, 80.55vw, 1160px); min-height: 0; overflow: visible; z-index: 1; }
+.hero-copy { width: min(940px, calc(100% - 48px)); margin-top: 202px; }
+.hero h1 { width: 100%; margin: 0 auto; font-size: clamp(48px, 4.85vw, 70px); font-weight: 650; line-height: 1.18; letter-spacing: -2.6px; text-transform: none; }
+.hero-copy > p { width: min(920px, 100%); margin-top: 32px; font-size: clamp(14px, 1.12vw, 16px); line-height: 1.55; }
+.hero-actions { margin-top: 44px; gap: 26px; }
+.hero-actions .button { min-height: 64px; padding: 0 33px; font-size: 19px; font-weight: 500; }
+.hero-art { inset: auto 0 142px; height: 365px; z-index: 1; }
+.cards-stage { overflow: visible; }
+.bank-card { top: 30px; width: min(26.2vw, 376px); height: min(32vw, 460px); padding: 29px 34px; border-radius: 29px; }
+.bank-card span { font-size: clamp(15px, 1.65vw, 23px); }
+.bank-card .card-chip { position: relative; width: 44px; height: 40px; margin: 10px 0 0 34px; border: 1px solid #8d5c31; border-radius: 7px; background: linear-gradient(135deg, #edc77e, #b9854c); box-shadow: 0 5px 8px #2b1f2d44; }
+.card-chip::before, .card-chip::after { position: absolute; content: ""; }
+.card-chip::before { inset: 0 33%; border-right: 1px solid #8d5c31; border-left: 1px solid #8d5c31; }
+.card-chip::after { top: 50%; right: 0; left: 0; border-top: 1px solid #8d5c31; }
+.bank-card b { margin: 7px 0 0 40px; font-size: 22px; }
+.bank-card strong { right: 29px; top: 24px; font-size: 19px; }
+.card-amber { top: 75px; transform: translateX(-123%) rotate(-10deg); }
+.card-violet { top: 47px; transform: translateX(-50%); }
+.card-slate { top: 69px; transform: translateX(23%) rotate(11deg); }
+.hero-bottom-wave { position: absolute; z-index: 2; inset: auto 0 0; height: 148px; background: none; pointer-events: none; }
+.hero-bottom-wave svg { display: block; width: 100%; height: 100%; fill: white; }
+.hero-scroll { position: absolute; z-index: 3; left: 50%; bottom: 66px; transform: translateX(-50%); }
+
+@media (max-width: 850px) {
+  .hero { height: 82vw; min-height: 690px; max-height: 900px; }
+  .hero-copy { margin-top: 145px; }
+  .hero h1 { font-size: clamp(38px, 5.4vw, 48px); }
+  .hero-copy > p { margin-top: 24px; }
+  .hero-actions { margin-top: 30px; }
+  .hero-actions .button { min-height: 54px; padding: 0 23px; font-size: 15px; }
+  .hero-art { height: 280px; bottom: 0; }
+  .bank-card { width: 29vw; height: 35vw; }
+  .card-violet { top: 30px; }
+  .hero-bottom-wave { height: 100px; }
+  .hero-scroll { bottom: 39px; }
+}
+
+@media (max-width: 620px) {
+  .fintech-navbar .nav-inner { width: calc(100% - 40px); height: 64px; }
+  .fintech-brand { font-size: 19px!important; }
+  .fintech-navbar .brand-mark { width: 25px; height: 25px; font-size: 18px; }
+  .hero { height: 640px; min-height: 640px; max-height: none; }
+  .hero-copy { width: calc(100% - 40px); margin-top: 116px; }
+  .hero h1 { max-width: 540px; font-size: clamp(34px, 9vw, 43px); line-height: 1.12; letter-spacing: -1.7px; }
+  .hero-copy > p { max-width: 420px; margin-top: 19px; font-size: 13px; line-height: 1.6; }
+  .hero-actions { flex-direction: column; align-items: center; gap: 10px; margin-top: 21px; }
+  .hero-actions .button { width: min(280px, 100%); min-height: 46px; padding: 0 18px; font-size: 12px; }
+  .hero-actions svg { width: 15px; height: 15px; }
+  .hero-art { height: 220px; bottom: 0; }
+  .bank-card { top: 59px; width: min(32vw, 160px); height: min(39vw, 190px); padding: 14px 13px; border-radius: 16px; }
+  .bank-card span { font-size: 12px; }
+  .bank-card .card-chip { width: 23px; height: 21px; margin: 5px 0 0 12px; border-radius: 4px; }
+  .bank-card b { margin: 4px 0 0 14px; font-size: 12px; }
+  .bank-card strong { right: 12px; top: 11px; font-size: 9px; }
+  .card-amber { top: 76px; transform: translateX(-100%) rotate(-10deg); }
+  .card-violet { top: 30px; }
+  .card-slate { top: 69px; transform: translateX(20%) rotate(11deg); }
+  .hero-bottom-wave { height: 70px; }
+  .hero-scroll { bottom: 18px; width: 68px; height: 68px; border-width: 5px; }
+  .hero-scroll > span { font-size: 6px; }
+  .hero-scroll i { width: 36px; height: 36px; }
+  .hero-scroll i svg { width: 20px; height: 20px; }
+}
