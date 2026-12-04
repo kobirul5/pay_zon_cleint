@@ -34,9 +34,14 @@ export default function HeroSection() {
       <a className="scroll-badge hero-scroll" href="#security" aria-label="Explore more">
         <span>Explore more · Explore more ·</span><i><ArrowDown size={26} /></i>
       </a>
-      <div className="hero-bottom-wave" aria-hidden="true">
-        <svg viewBox="0 0 1000 148" preserveAspectRatio="none"><path d="M0 0 C280 0 360 0 425 96 C455 138 475 148 500 148 C525 148 545 138 575 96 C640 0 720 0 1000 0 V148 H0 Z" /></svg>
-      </div>
+      <svg className="hero-bottom-wave" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <clipPath id="hero-cards-clip" clipPathUnits="objectBoundingBox">
+            <path d="M0 0 H1 V.872 C.72 .872 .64 .872 .575 .924 C.545 .985 .525 1 .5 1 C.475 1 .455 .985 .425 .924 C.36 .872 .28 .872 0 .872 Z" />
+          </clipPath>
+        </defs>
+        <path d="M0 872 C280 872 360 872 425 924 C455 985 475 1000 500 1000 C525 1000 545 985 575 924 C640 872 720 872 1000 872 V1000 H0 Z" fill="#fff" />
+      </svg>
     </section>
   );
 }
