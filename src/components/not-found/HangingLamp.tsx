@@ -1,13 +1,22 @@
 "use client";
 
+import { motion, useReducedMotion } from "motion/react";
+
 export default function HangingLamp() {
+  const shouldReduceMotion = useReducedMotion();
+
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex h-[700px] justify-center overflow-visible">
       {/* 
         Single Unified Pendulum Assembly:
         Swings smoothly from left to right and right to left from ceiling pivot.
       */}
-      <div className="origin-top animate-lamp-pendulum motion-reduce:animate-none motion-reduce:rotate-[-5deg] relative flex flex-col items-center">
+      <motion.div
+        className="relative origin-top flex flex-col items-center"
+        initial={{ rotate: shouldReduceMotion ? -5 : 26 }}
+        animate={{ rotate: shouldReduceMotion ? -5 : [26, -26, 26] }}
+        transition={shouldReduceMotion ? { duration: 0 } : { duration: 6.6, repeat: Infinity, ease: [[0.37, 0, 0.63, 1], [0.37, 0, 0.63, 1]] }}
+      >
         {/* Top ceiling wire */}
         <div className="h-20 w-[1.5px] bg-gradient-to-b from-neutral-800 via-neutral-500 to-neutral-400 sm:h-24" />
 
@@ -159,7 +168,7 @@ export default function HangingLamp() {
             </g>
           </svg>
         </div>
-      </div>
+      </motion.div>
     </div>
   );
 }

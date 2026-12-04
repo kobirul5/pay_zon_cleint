@@ -1,24 +1,37 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import ButtonLink from "./ButtonLink";
 
 const cards = [
   {
     tone: "amber",
+    src: "/hero/2.png",
+    width: 475,
+    height: 656,
+    alt: "Orange Payzon payment card",
     position:
-      "top-[75px] transform-[translateX(-123%)_rotate(-10deg)] bg-[linear-gradient(145deg,#ffbd61,#ef874a)] max-[850px]:transform-[translateX(-125%)_rotate(-10deg)] max-[620px]:top-[76px] max-[620px]:transform-[translateX(-100%)_rotate(-10deg)] min-[1500px]:top-[85px]",
+      "top-[75px] transform-[translateX(-123%)] max-[850px]:transform-[translateX(-125%)] max-[620px]:top-[76px] max-[620px]:transform-[translateX(-100%)] min-[1500px]:top-[85px]",
   },
   {
     tone: "violet",
+    src: "/hero/1.png",
+    width: 394,
+    height: 666,
+    alt: "Purple Payzon payment card",
     position:
-      "top-[47px] z-[2] transform-[translateX(-50%)] bg-[linear-gradient(145deg,#9450bd,#5d45a7_58%,#ba705d)] max-[850px]:top-[30px] max-[620px]:top-[30px]",
+      "top-[47px] z-[2] transform-[translateX(-50%)] max-[850px]:top-[30px] max-[620px]:top-[30px]",
   },
   {
     tone: "slate",
+    src: "/hero/3.png",
+    width: 504,
+    height: 666,
+    alt: "Dark gray Payzon payment card",
     position:
-      "top-[69px] transform-[translateX(23%)_rotate(11deg)] bg-[linear-gradient(145deg,#777b81,#434b57)] max-[850px]:transform-[translateX(25%)_rotate(10deg)] max-[620px]:top-[69px] max-[620px]:transform-[translateX(20%)_rotate(11deg)] min-[1500px]:top-[78px]",
+      "top-[69px] transform-[translateX(23%)] max-[850px]:transform-[translateX(25%)] max-[620px]:top-[69px] max-[620px]:transform-[translateX(20%)] min-[1500px]:top-[78px]",
   },
 ];
 
@@ -35,18 +48,17 @@ function PaymentCards() {
         aria-hidden="true"
         className="absolute inset-0 bg-[linear-gradient(#fff8_1px,transparent_1px),linear-gradient(90deg,#fff8_1px,transparent_1px)] bg-[size:76px_76px] opacity-50 [mask-image:linear-gradient(transparent,#000_18%,#000)]"
       />
-      {cards.map(({ tone, position }) => (
-        <div
+      {cards.map(({ tone, src, width, height, alt, position }) => (
+        <Image
           key={tone}
-          className={`absolute left-1/2 top-[30px] flex h-[min(32vw,460px)] w-[min(26.2vw,376px)] rounded-[29px] border border-white/30 px-[34px] py-[29px] text-white shadow-[0_25px_45px_#233b5a36] max-[850px]:h-[35vw] max-[850px]:w-[29vw] max-[620px]:top-[59px] max-[620px]:h-[min(39vw,190px)] max-[620px]:w-[min(32vw,160px)] max-[620px]:rounded-2xl max-[620px]:px-[13px] max-[620px]:py-[14px] ${position}`}
-        >
-          <span className="[writing-mode:vertical-rl] text-[clamp(15px,1.65vw,23px)] tracking-[1px] max-[620px]:text-xs">Alex Morgan</span>
-          <i className="relative mt-[10px] ml-[34px] block h-10 w-11 shrink-0 rounded-[7px] border border-[#8d5c31] bg-[linear-gradient(135deg,#edc77e,#b9854c)] shadow-[0_5px_8px_#2b1f2d44] before:absolute before:inset-y-0 before:left-1/3 before:w-px before:bg-[#8d5c31] after:absolute after:inset-y-0 after:right-1/3 after:w-px after:bg-[#8d5c31] max-[620px]:mt-[5px] max-[620px]:ml-3 max-[620px]:h-[21px] max-[620px]:w-[23px] max-[620px]:rounded">
-            <span className="absolute inset-x-0 top-1/2 h-px bg-[#8d5c31]" />
-          </i>
-          <b className="mt-[7px] ml-10 [writing-mode:vertical-rl] text-[22px] tracking-[4px] max-[620px]:mt-1 max-[620px]:ml-[14px] max-[620px]:text-xs">••••</b>
-          <strong className="absolute top-6 right-[29px] text-[19px] font-semibold italic tracking-[1px] max-[620px]:top-[11px] max-[620px]:right-3 max-[620px]:text-[9px]">PAYZON</strong>
-        </div>
+          src={src}
+          width={width}
+          height={height}
+          alt={alt}
+          sizes="(max-width: 620px) 32vw, (max-width: 850px) 29vw, 394px"
+          className={`absolute left-1/2 top-[30px] h-auto w-[min(26.2vw,394px)] max-[850px]:w-[29vw] max-[620px]:w-[min(32vw,160px)] ${position}`}
+          preload={tone === "violet"}
+        />
       ))}
     </div>
   );
