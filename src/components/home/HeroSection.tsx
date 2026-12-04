@@ -106,9 +106,14 @@ export default function HeroSection() {
         href="#security"
         aria-label="Explore more"
       >
-        <span className="absolute inset-[5px] grid place-items-center text-[8px] tracking-[1px] text-[#293748] [word-spacing:3px] max-[620px]:text-[6px]">
-          Explore more · Explore more ·
-        </span>
+        <svg className="pointer-events-none absolute inset-0 size-full" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <path id="hero-scroll-text" d="M60 15 A45 45 0 1 1 60 105 A45 45 0 1 1 60 15" />
+          </defs>
+          <text fill="#293748" fontSize="10" fontWeight="500" letterSpacing="1.3">
+            <textPath href="#hero-scroll-text" textLength="254" lengthAdjust="spacing">Explore more · Explore more · Explore more ·</textPath>
+          </text>
+        </svg>
         <i className="relative grid size-[51px] place-items-center rounded-full bg-[#087ef5] text-white not-italic max-[620px]:size-9">
           <ArrowDown size={26} className="max-[620px]:size-5" />
         </i>
