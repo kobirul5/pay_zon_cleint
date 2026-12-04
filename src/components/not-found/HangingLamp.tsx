@@ -6,7 +6,7 @@ export default function HangingLamp() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex h-[700px] justify-center overflow-visible">
+    <div className="pointer-events-none absolute inset-x-0 top-[72px] z-10 flex h-[700px] justify-center overflow-visible sm:top-[88px]">
       {/* 
         Single Unified Pendulum Assembly:
         Swings smoothly from left to right and right to left from ceiling pivot.

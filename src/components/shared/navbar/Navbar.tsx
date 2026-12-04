@@ -33,9 +33,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
   const isDarkSurface = variant === "dark";
 
   const headerTone = isDarkSurface
-    ? isScrolled
-      ? "bg-[#111113]/85 border-b border-white/10 backdrop-blur-xl"
-      : "bg-transparent"
+    ? "bg-[#111113]/90 border-b border-white/10 backdrop-blur-xl"
       : isScrolled
         ? "bg-white/90 border-b border-[#087ef5]/10 backdrop-blur-xl shadow-[0_8px_30px_rgba(8,126,245,0.06)]"
       : "bg-transparent";
