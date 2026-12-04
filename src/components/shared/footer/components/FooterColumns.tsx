@@ -13,7 +13,7 @@ const FOOTER_COLUMNS = [
   {
     heading: "Company",
     links: [
-      { label: "About us", href: "/#about" },
+      { label: "About us", href: "/coming-soon" },
       { label: "Careers", href: "/coming-soon" },
       { label: "Journal", href: "/coming-soon" },
     ],

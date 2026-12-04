@@ -48,7 +48,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${headerTone}`}
     >
-      <div className={`${isDarkSurface ? "mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8 lg:px-10" : "mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between max-[620px]:h-16 max-[620px]:w-[calc(100%-40px)]"}`}>
+      <div className="mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between max-[620px]:h-16 max-[620px]:w-[calc(100%-40px)]">
         <Link
           href="/#hero"
           className="inline-flex items-center transition-opacity hover:opacity-80"
@@ -64,7 +64,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
           />
         </Link>
 
-        <nav aria-label="Primary" className={`${isDarkSurface ? "" : "mx-auto gap-[clamp(25px,3vw,48px)]"} hidden items-center md:flex`}>
+        <nav aria-label="Primary" className="mx-auto hidden items-center gap-[clamp(25px,3vw,48px)] md:flex">
           {NAV_LINKS.map((item) => <Link key={item.label} href={item.href} className={`text-xs font-medium tracking-wide transition-colors ${linkHoverTone}`}>{item.label}</Link>)}
         </nav>
 
@@ -73,7 +73,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
           isDarkSurface={isDarkSurface}
           isMobileMenuOpen={isMobileMenuOpen}
           onToggleMobileMenu={() => setIsMobileMenuOpen((prev) => !prev)}
-          fintech={!isDarkSurface}
+          fintech
         />
       </div>
 
@@ -111,7 +111,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="mt-2 inline-flex items-center justify-center rounded-full bg-[#087ef5] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#0567ca]"
               >
-                My Account
+                Login
               </Link>
             </div>
           </motion.div>
