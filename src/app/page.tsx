@@ -8,7 +8,7 @@ import CTASection from "@/components/home/CTASection";
 
 export default function HomePage() {
   return (
-    <div className="fintech-site">
+    <div className="min-h-screen overflow-hidden text-[#111c2d]">
       <Navbar />
       <main>
         <HeroSection />

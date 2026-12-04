@@ -48,12 +48,12 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${headerTone}`}
     >
-      <div className={`${isDarkSurface ? "mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8 lg:px-10" : "mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between"}`}>
+      <div className={`${isDarkSurface ? "mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8 lg:px-10" : "mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between max-[620px]:h-16 max-[620px]:w-[calc(100%-40px)]"}`}>
         <Link
           href="/#hero"
-          className={`inline-flex items-center gap-2.5 font-sans text-[23px] font-bold tracking-[-0.8px] transition-opacity hover:opacity-80 ${textTone}`}
+          className={`inline-flex items-center gap-2.5 font-sans text-[23px] font-bold tracking-[-0.8px] transition-opacity hover:opacity-80 max-[620px]:text-[19px] ${textTone}`}
         >
-          {isDarkSurface ? "Payzon" : <><span className="grid size-[29px] skew-y-[-5deg] place-items-center rounded-[9px_4px_9px_4px] bg-[#087ef5] text-[21px] leading-none font-extrabold italic text-white" aria-hidden="true">P</span><span>Payzon</span></>}
+          {isDarkSurface ? "Payzon" : <><span className="grid size-[29px] skew-y-[-5deg] place-items-center rounded-[9px_4px_9px_4px] bg-[#087ef5] text-[21px] leading-none font-extrabold italic text-white max-[620px]:size-[25px] max-[620px]:text-[18px]" aria-hidden="true">P</span><span>Payzon</span></>}
         </Link>
 
         <nav aria-label="Primary" className={`${isDarkSurface ? "" : "mx-auto gap-[clamp(25px,3vw,48px)]"} hidden items-center md:flex`}>

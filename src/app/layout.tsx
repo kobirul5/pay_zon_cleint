@@ -13,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth [scroll-padding-top:85px]">
       <head>
         <link rel="preconnect" href="https://api.fontshare.com" />
         <link

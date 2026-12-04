@@ -27,7 +27,7 @@ export default function WalletMockup({ screen = "balance", large = false }: { sc
   const screenPadding = large ? "px-[15px] pt-[25px]" : "px-[11px] pt-[18px]";
 
   return (
-    <div className={`relative h-full w-full ${large ? "" : "phone-scene"}`} aria-label="Payzon wallet app preview">
+    <div className="relative h-full w-full" aria-label="Payzon wallet app preview">
       <div className={phone}>
         <div className={`h-full overflow-hidden rounded-[24px] bg-[linear-gradient(180deg,#c7e7f8_0%,#f4f5f5_42%,#f8f8f8_100%)] pb-3 text-[#172130] ${screenPadding} ${screen !== "balance" ? "pt-[22px]" : ""} ${large ? "rounded-[29px] pb-[12px]" : ""}`}>
           <div className="flex justify-between px-[5px] text-[8px] font-bold"><span>9:41</span><span>▮▮ ◉ ▰</span></div>
@@ -73,7 +73,7 @@ export default function WalletMockup({ screen = "balance", large = false }: { sc
             </>
           )}
         </div>
-        {!large && <div className="absolute top-[5px] left-1/2 z-[2] h-[17px] w-[87px] -translate-x-1/2 rounded-b-[14px] bg-[#171b21]" />}
+        <div className={`absolute top-[5px] left-1/2 z-[2] -translate-x-1/2 rounded-b-[14px] bg-[#171b21] ${large ? "h-[19px] w-[102px]" : "h-[17px] w-[87px]"}`} />
       </div>
     </div>
   );

@@ -7,7 +7,7 @@ export default function HangingLamp() {
         Single Unified Pendulum Assembly:
         Swings smoothly from left to right and right to left from ceiling pivot.
       */}
-      <div className="lamp-pendulum-assembly relative flex flex-col items-center">
+      <div className="origin-top animate-lamp-pendulum motion-reduce:animate-none motion-reduce:rotate-[-5deg] relative flex flex-col items-center">
         {/* Top ceiling wire */}
         <div className="h-20 w-[1.5px] bg-gradient-to-b from-neutral-800 via-neutral-500 to-neutral-400 sm:h-24" />
 
