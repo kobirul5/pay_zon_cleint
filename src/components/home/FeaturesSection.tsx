@@ -7,8 +7,8 @@ import FeatureItem, { type FeatureItemData } from "./FeatureItem";
 
 const features: FeatureItemData[] = [
   { number: "01", title: "Send & receive money", description: "Move money in moments. Send to friends or get paid with a few taps, with clear updates along the way.", screen: "balance" },
-  { number: "02", title: "Bill payments", description: "Pay utilities and subscriptions from one place. Schedule payments and stay ahead of every due date.", screen: "bills", reverse: true, note: "Bill paid" },
-  { number: "03", title: "Transaction tracking", description: "See every payment as it happens. Search your activity and get a clearer picture of your spending.", screen: "activity", note: "Looking good" },
+  { number: "02", title: "Bill payments", description: "Pay utilities and subscriptions from one place. Schedule payments and stay ahead of every due date.", screen: "bills", reverse: true },
+  { number: "03", title: "Transaction tracking", description: "See every payment as it happens. Search your activity and get a clearer picture of your spending.", screen: "activity" },
 ];
 
 export default function FeaturesSection() {
