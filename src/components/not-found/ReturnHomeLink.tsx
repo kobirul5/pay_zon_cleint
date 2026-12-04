@@ -7,7 +7,7 @@ export default function ReturnHomeLink() {
         href="/"
         className="inline-flex items-center gap-1.5 text-xs text-neutral-500 transition-colors hover:text-white"
       >
-        <span>← Return to PayZen</span>
+        <span>← Return to DERMÉA</span>
       </Link>
     </div>
   );

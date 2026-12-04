@@ -7,13 +7,25 @@ interface NavbarActionsProps {
   isDarkSurface: boolean;
   isMobileMenuOpen: boolean;
   onToggleMobileMenu: () => void;
+  fintech?: boolean;
 }
 
 export default function NavbarActions({
   isDarkSurface,
   isMobileMenuOpen,
   onToggleMobileMenu,
+  fintech = false,
 }: NavbarActionsProps) {
+  if (fintech) {
+    return (
+      <div className="flex items-center gap-3">
+        <Link href="/coming-soon" className="fintech-login">Login</Link>
+        <button type="button" onClick={onToggleMobileMenu} aria-expanded={isMobileMenuOpen} aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"} className="fintech-mobile-toggle md:hidden">
+          {isMobileMenuOpen ? <X className="size-4" /> : <Menu className="size-4" />}
+        </button>
+      </div>
+    );
+  }
   const linkTone = isDarkSurface
     ? "text-[#fdf2ea]/85 hover:text-white"
     : "text-[#5b2108] hover:text-[#2b1810]";
@@ -26,7 +38,7 @@ export default function NavbarActions({
     <div className="flex items-center gap-3 sm:gap-5">
       <Link
         href="/coming-soon"
-        aria-label="Explore PayZen"
+        aria-label="Explore DERMÉA"
         className={`hidden items-center gap-1.5 text-xs font-medium tracking-wide transition-colors sm:inline-flex ${linkTone}`}
       >
         <Search className="size-3.5" />

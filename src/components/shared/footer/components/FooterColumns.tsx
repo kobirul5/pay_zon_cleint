@@ -2,61 +2,51 @@ import Link from "next/link";
 
 const FOOTER_COLUMNS = [
   {
-    heading: "PayZen",
+    heading: "Product",
     links: [
-      { label: "Home", href: "/#hero" },
-      { label: "Payments", href: "/#payments" },
+      { label: "Features", href: "/#features" },
       { label: "Security", href: "/#security" },
-      { label: "Get started", href: "/coming-soon" },
+      { label: "How it works", href: "/#how-it-works" },
     ],
   },
   {
     heading: "Company",
     links: [
-      { label: "About", href: "/#about" },
+      { label: "About us", href: "/#about" },
       { label: "Careers", href: "/coming-soon" },
-      { label: "Contact", href: "/coming-soon" },
-      { label: "Updates", href: "/coming-soon" },
+      { label: "Journal", href: "/coming-soon" },
     ],
   },
   {
-    heading: "Resources",
+    heading: "Support",
     links: [
       { label: "Help center", href: "/coming-soon" },
-      { label: "FAQs", href: "/#faq" },
-      { label: "Privacy", href: "/coming-soon" },
-      { label: "Terms", href: "/coming-soon" },
-    ],
-  },
-  {
-    heading: "Connect",
-    links: [
-      { label: "LinkedIn", href: "/coming-soon" },
-      { label: "Instagram", href: "/coming-soon" },
-      { label: "Support", href: "/coming-soon" },
-      { label: "Contact us", href: "/coming-soon" },
+      { label: "FAQs", href: "/coming-soon" },
+      { label: "Contact us", href: "mailto:hello@dermea.example" },
     ],
   },
 ];
 
 export default function FooterColumns() {
   return (
-    <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:gap-12">
+    <div className="footer-main">
+      <div className="footer-brand-col">
+        <Link href="/#hero" className="brand brand-footer" aria-label="DERMÉA home">
+          <span className="brand-mark" aria-hidden="true">D</span><span>DERMÉA</span>
+        </Link>
+        <p>Your money, in good hands.<br />A secure digital wallet for everyday life.</p>
+        <div className="socials">
+          <a href="/coming-soon" aria-label="Instagram">ig</a>
+          <a href="/coming-soon" aria-label="LinkedIn">in</a>
+          <a href="/coming-soon" aria-label="X">𝕏</a>
+        </div>
+      </div>
       {FOOTER_COLUMNS.map((column) => (
-        <div key={column.heading} className="space-y-3.5">
-          <h3 className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#f7b99b]">
-            {column.heading}
-          </h3>
-          <ul className="space-y-2">
+        <div key={column.heading} className="footer-column">
+          <h3>{column.heading}</h3>
+          <ul>
             {column.links.map((link) => (
-              <li key={link.label}>
-                <Link
-                  href={link.href}
-                  className="text-xs text-[#fdf2ea]/75 transition-colors hover:text-[#f7b99b]"
-                >
-                  {link.label}
-                </Link>
-              </li>
+              <li key={link.label}><Link href={link.href}>{link.label}</Link></li>
             ))}
           </ul>
         </div>
