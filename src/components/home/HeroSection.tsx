@@ -35,7 +35,7 @@ export default function HeroSection() {
         <span>Explore more · Explore more ·</span><i><ArrowDown size={26} /></i>
       </a>
       <div className="hero-bottom-wave" aria-hidden="true">
-        <svg viewBox="0 0 1000 110" preserveAspectRatio="none"><path d="M0 0 C280 0 360 0 425 60 C455 98 475 110 500 110 C525 110 545 98 575 60 C640 0 720 0 1000 0 V110 H0 Z" /></svg>
+        <svg viewBox="0 0 1000 280" preserveAspectRatio="none"><path d="M0 0 C280 0 360 0 425 96 C455 138 475 148 500 148 C525 148 545 138 575 96 C640 0 720 0 1000 0 V280 H0 Z" /></svg>
       </div>
     </section>
   );
