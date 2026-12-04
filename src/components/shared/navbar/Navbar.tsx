@@ -60,7 +60,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
             width={267}
             height={65}
             className={`h-auto w-[136px] max-[620px]:w-[124px] ${isDarkSurface ? "brightness-0 invert" : ""}`}
-            priority
+            preload
           />
         </Link>
 
