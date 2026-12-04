@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: "Gambarino", Georgia, "Times New Roman", serif;
+  --font-gambarino: "Gambarino", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-espresso: #672306;
+  --color-espresso-deep: #4e1a04;
+  --color-terracotta: #c87249;
+  --color-peach: #f5ae8b;
+  --color-peach-soft: #f8c4aa;
+  --color-blush: #fdf1ea;
+  --color-ink: #2b1810;
+  --color-muted: #6e5a52;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-[#2b1810];
+  }
+}
+
+/* ============================================================
+   Custom 404 / Coming Soon — Realistic Soft Animated Hanging Light
+   ============================================================ */
+
+@keyframes lamp-pendulum {
+  0% {
+    transform: rotate(26deg);
+    animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+  }
+
+  50% {
+    transform: rotate(-26deg);
+    animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+  }
+
+  100% {
+    transform: rotate(26deg);
+  }
+}
+
+.lamp-pendulum-assembly {
+  transform-origin: 50% 0%;
+  animation: lamp-pendulum 6.6s infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lamp-pendulum-assembly {
+    animation: none;
+    transform: rotate(-5deg);
+  }
+}
