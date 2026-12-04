@@ -23,10 +23,10 @@ const cards = [
 ];
 
 const primaryButton =
-  "inline-flex min-h-16 items-center justify-center gap-3 rounded-full bg-[#087ef5] px-[33px] text-[19px] font-medium text-white shadow-[0_9px_24px_#087ef526] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_25px_#087ef52d] max-[850px]:min-h-[54px] max-[850px]:px-[23px] max-[850px]:text-[15px] max-[620px]:min-h-[46px] max-[620px]:w-[min(280px,100%)] max-[620px]:px-[18px] max-[620px]:text-[12px]";
+  "inline-flex min-h-16 items-center justify-center gap-3 rounded-full bg-[#087ef5] px-[33px] text-[19px] font-medium text-white! shadow-[0_9px_24px_#087ef526] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_25px_#087ef52d] max-[850px]:min-h-[54px] max-[850px]:px-[23px] max-[850px]:text-[15px] max-[620px]:min-h-[46px] max-[620px]:w-[min(280px,100%)] max-[620px]:px-[18px] max-[620px]:text-[12px]";
 
 const secondaryButton =
-  "inline-flex min-h-16 items-center justify-center gap-3 rounded-full border border-[#d8eaff] bg-[#ffffffa8] px-[33px] text-[19px] font-medium text-[#087ef5] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 max-[850px]:min-h-[54px] max-[850px]:px-[23px] max-[850px]:text-[15px] max-[620px]:min-h-[46px] max-[620px]:w-[min(280px,100%)] max-[620px]:px-[18px] max-[620px]:text-[12px]";
+  "inline-flex min-h-16 items-center justify-center gap-3 rounded-full border border-[#d8eaff] bg-[#ffffffa8] px-[33px] text-[19px] font-medium text-[#087ef5]! transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 max-[850px]:min-h-[54px] max-[850px]:px-[23px] max-[850px]:text-[15px] max-[620px]:min-h-[46px] max-[620px]:w-[min(280px,100%)] max-[620px]:px-[18px] max-[620px]:text-[12px]";
 
 function PaymentCards() {
   return (
