@@ -6,6 +6,8 @@ const FOOTER_COLUMNS = [
     heading: "Product",
     links: [
       { label: "Features", href: "/#features" },
+      { label: "Solutions", href: "/#solutions" },
+      { label: "Pricing", href: "/#pricing" },
       { label: "Security", href: "/#security" },
       { label: "How it works", href: "/#how-it-works" },
     ],

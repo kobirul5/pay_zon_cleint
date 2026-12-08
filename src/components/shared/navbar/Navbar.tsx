@@ -7,10 +7,10 @@ import { AnimatePresence, motion } from "motion/react";
 import NavbarActions from "./NavbarActions";
 
 const NAV_LINKS = [
-  { label: "Home", href: "/#hero" },
   { label: "Security", href: "/#security" },
   { label: "Features", href: "/#features" },
-  { label: "How It Works", href: "/#how-it-works" },
+  { label: "Solutions", href: "/#solutions" },
+  { label: "Pricing", href: "/#pricing" },
   { label: "Reviews", href: "/#testimonials" },
   { label: "FAQ", href: "/#faq" },
 ];
@@ -64,7 +64,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
           />
         </Link>
 
-        <nav aria-label="Primary" className="mx-auto hidden items-center gap-[clamp(25px,3vw,48px)] md:flex">
+        <nav aria-label="Primary" className="mx-auto hidden items-center gap-[clamp(18px,2.5vw,38px)] md:flex">
           {NAV_LINKS.map((item) => <Link key={item.label} href={item.href} className={`text-xs font-medium tracking-wide transition-colors ${linkHoverTone}`}>{item.label}</Link>)}
         </nav>
 
