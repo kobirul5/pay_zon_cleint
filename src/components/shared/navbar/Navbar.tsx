@@ -11,6 +11,8 @@ const NAV_LINKS = [
   { label: "Security", href: "/#security" },
   { label: "Features", href: "/#features" },
   { label: "How It Works", href: "/#how-it-works" },
+  { label: "Reviews", href: "/#testimonials" },
+  { label: "FAQ", href: "/#faq" },
 ];
 
 interface NavbarProps {

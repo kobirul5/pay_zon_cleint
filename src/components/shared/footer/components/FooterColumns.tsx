@@ -22,7 +22,7 @@ const FOOTER_COLUMNS = [
     heading: "Support",
     links: [
       { label: "Help center", href: "/coming-soon" },
-      { label: "FAQs", href: "/coming-soon" },
+      { label: "FAQs", href: "/#faq" },
       { label: "Contact us", href: "mailto:hello@payzon.example" },
     ],
   },

@@ -4,6 +4,8 @@ import HeroSection from "@/components/home/HeroSection";
 import SecuritySection from "@/components/home/SecuritySection";
 import FeaturesSection from "@/components/home/FeaturesSection";
 import HowItWorksSection from "@/components/home/HowItWorksSection";
+import TestimonialsSection from "@/components/home/TestimonialsSection";
+import FAQSection from "@/components/home/FAQSection";
 import CTASection from "@/components/home/CTASection";
 
 export default function HomePage() {
@@ -15,6 +17,8 @@ export default function HomePage() {
         <SecuritySection />
         <FeaturesSection />
         <HowItWorksSection />
+        <TestimonialsSection />
+        <FAQSection />
         <CTASection />
       </main>
       <Footer />
